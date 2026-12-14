@@ -8,3 +8,4 @@
 
 
 - View Sprint 1 completion notes in [docs/sprint-1-retro.md](./docs/sprint-1-retro.md).
+- Track pre-release device checks in [docs/qa-verification-checklist.md](./docs/qa-verification-checklist.md)
